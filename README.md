@@ -15,7 +15,7 @@ Custom TRNSYS debugging component designed to monitor multiple input values and 
 1. Clone the repo or download the source files:
 
    ```bash
-   git clone https://github.com/allachance/TRNSYS-RelationalOperators-Type3808-3813.git
+   git clone https://github.com/allachance/TRNSYS-Debug-Type3826.git
    ```
 
 2. Copy the folders into your TRNSYS 18 installation directory, e.g., ```C:\TRNSYS18```
