@@ -1,0 +1,30 @@
+# Build & Dist
+build
+.buildtool
+dist
+*.exe
+*.dll
+*.csv
+runs/
+bin
+
+# Nim
+nimble.paths
+nimble.develop
+nimbledeps/
+
+# Written by `nimble test`
+tests/dck/
+
+# TRNSYS
+*.log
+*.lst
+*.tmp
+*.PTI
+*.out
+*.BAL
+*.plt
+*.jsonl
+*.bld
+*.trn
+*.inf

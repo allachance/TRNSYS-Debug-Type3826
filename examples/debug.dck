@@ -1,0 +1,51 @@
+VERSION 18
+
+*******************************************************************************
+*** Type3826 example: warns when a room is over 25 degrees
+*******************************************************************************
+
+
+* CONSTANTS "START, STOP and STEP"
+CONSTANTS 3
+START = 0
+STOP  = 24
+STEP  = 1
+*------------------------------------------------------------------------------
+
+*******************************************************************************
+*** Control cards
+*******************************************************************************
+SIMULATION START STOP STEP
+TOLERANCES 0.001 0.001
+LIMITS 30 30 30
+DFQ 1
+WIDTH 80
+LIST
+SOLVER 0 1 1
+NAN_CHECK 0
+OVERWRITE_CHECK 0
+TIME_REPORT 0
+EQSOLVER 0
+* EQUATIONS "Room"
+EQUATIONS 1
+Temperature = 22 + 4 * SIN(15 * (TIME - 9))
+*$UNIT_NAME Room
+*$UNIT_NUMBER 1
+*------------------------------------------------------------------------------
+* Model "Debug" (Type 3826)
+*
+
+UNIT 2 TYPE 3826	 Debug
+*$UNIT_NAME Debug
+*$MODEL Utility (Addons)\Debug\Type3826.xmltmf
+PARAMETERS 3
+1	! 1 Flag Mode
+2	! 2 Trigger Mode
+25	! 3 Trigger Value
+INPUTS 1
+Temperature	! Room:Temperature ->Input-1
+*** INITIAL INPUT VALUES
+0
+*------------------------------------------------------------------------------
+
+END

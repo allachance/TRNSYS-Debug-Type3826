@@ -1,0 +1,15 @@
+[package]
+name = "debug"
+version = "0.2.0"
+description = "Raises a TRNSYS warning or error when an input meets a trigger condition"
+author = "Alex Lachance"
+license = "MIT"
+repository = "https://github.com/allachance/debug.trnsys"
+types = ["3826"]
+readme = "README.md"
+license-files = ["LICENSE"]
+
+[x64]
+release-dll = "build/dll/ReleaseDLLs/debug.dll"
+debug-dll = "build/dll/DebugDLLs/debug.dll"
+proformas = "build/proformas"
