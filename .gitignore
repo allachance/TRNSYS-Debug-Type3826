@@ -13,6 +13,9 @@ nimble.paths
 nimble.develop
 nimbledeps/
 
+# Python
+.venv/
+
 # Written by `nimble test`
 tests/dck/
 
